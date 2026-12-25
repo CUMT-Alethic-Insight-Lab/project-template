@@ -28,6 +28,9 @@ Use this repository as the starting point for new projects. It provides a minima
 - [ ] Rename the project: update the title and intro in `README.md`. / 修改名称：更新 `README.md` 的标题与简介。
 - [ ] Set the repository description and website (if any) in the GitHub repo settings. / 在 GitHub 仓库设置中填写 Description 与 Website（如有）。
 - [ ] Add topics so the repository is discoverable within the org. / 添加 Topics，便于在 org 内检索。
+- [ ] Confirm at least one maintainer and link to an approved public contact channel in `README.md`. / 确认至少一名维护者，在 `README.md` 中仅列出获准公开的维护入口。
+- [ ] Record the backup role for each key duty or flag the vacancy. Link to an existing PR or drill record if it shows independent completion. / 在维护记录中注明各项关键职责的代管角色或空缺。若已有 PR 或演练记录能证明独立完成，附上链接。
+- [ ] Set the next review date and specify when to retire the project. / 在维护记录中写明下次复核日期和项目退役条件。
 - [ ] Keep or adjust the license; the default is MIT. / 保留或调整许可证，默认为 MIT。
 - [ ] Extend `.gitignore` for the project's language and toolchain. / 按项目语言与工具链扩展 `.gitignore`。
 - [ ] Fill in the `TODO` placeholders in `AGENTS.md` (build/test commands). / 填写 `AGENTS.md` 中的 `TODO` 占位（构建/测试命令）。
